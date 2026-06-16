@@ -31,4 +31,4 @@ This repository contains the LaTeX source code for a modern resume template feat
 - ✨ Minimal design with professional typography
 - 🔗 Hyperlinked contact information and social profiles
 - 🤖 Optimized spacing for ATS (Applicant Tracking System) compatibility
-- 📄 Single-page format" 
+- 📄 Single-page format
